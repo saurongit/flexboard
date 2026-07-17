@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=FlexBoard
+Comment=Floating virtual keyboard
+Exec=/usr/bin/env flexboard
+Icon=flexboard
+Terminal=false
+StartupNotify=true
+Categories=Utility;Accessibility;GTK;
+Keywords=keyboard;virtual;on-screen;emoji;
+StartupWMClass=flexboard
